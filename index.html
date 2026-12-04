@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Amanda Shoes | Handmade shoes for women and men</title>
+    <meta
+      name="description"
+      content="Handmade slides, sandals and loafers for women and men, made by hand. Order online or on WhatsApp."
+    />
+    <meta name="theme-color" content="#26140F" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='12' fill='%23B8794A'/%3E%3Cpath d='M10 27c0-6 3-10 8-12l10 6c3 2 4 4 4 6H10z' fill='%2326140F'/%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Manrope:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script>
+      // Content is only hidden for the scroll animation while script.js is running.
+      // If script.js has not started within 2.5 seconds (wrong file name or folder),
+      // show everything and display a warning.
+      document.documentElement.classList.add("js");
+      setTimeout(function () {
+        var root = document.documentElement;
+        if (root.hasAttribute("data-ready")) return;
+        root.classList.remove("js");
+        var warning = document.getElementById("script-warning");
+        if (warning) warning.hidden = false;
+        console.error(
+          "script.js did not load. Check that the file is named exactly script.js and sits in the same folder as the pages.",
+        );
+      }, 2500);
+    </script>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="script-warning" id="script-warning" role="alert" hidden>
+      The shop, basket and menu are switched off because
+      <strong>script.js</strong> did not load. Check that the file is named
+      exactly <strong>script.js</strong> and is in the same folder as the pages.
+    </div>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <p data-bind="topbarLeft">Handmade shoes for women and men</p>
+        <p>
+          <a
+            data-href="whatsapp"
+            href="contact.html"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Order on WhatsApp<span class="sr-only">
+              (opens in a new tab)</span
+            ></a
+          >
+        </p>
+      </div>
+    </div>
+
+    <header class="site-header" id="site-header">
+      <div class="container header-inner">
+        <a class="logo" href="index.html" aria-label="Home">
+          <span class="logo-mark" aria-hidden="true" data-bind="initial"
+            >A</span
+          >
+          <span class="logo-name" data-bind="name">Amanda Shoes</span>
+        </a>
+        <nav class="nav" id="primary-nav" aria-label="Main">
+          <ul class="nav-list">
+            <li>
+              <a class="nav-link" href="index.html" aria-current="page">Home</a>
+            </li>
+            <li><a class="nav-link" href="shop.html">Shop</a></li>
+            <li><a class="nav-link" href="about.html">About</a></li>
+            <li><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="header-tools">
+          <button
+            class="basket-btn"
+            type="button"
+            data-open-basket
+            aria-label="Open basket"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M5 8h14l-1.2 12H6.2zM9 8V6a3 3 0 0 1 6 0v2"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+            <span class="basket-count" data-basket-count>0</span>
+          </button>
+          <button
+            class="menu-toggle"
+            type="button"
+            id="menu-toggle"
+            aria-expanded="false"
+            aria-controls="primary-nav"
+            aria-label="Open menu"
+          >
+            <span class="menu-lines" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <h1>Handmade shoes for women and men.</h1>
+            <p class="lead">
+              Slides, sandals and loafers made by Amanda, in styles for her and
+              for him. Choose your size, then order online or on WhatsApp.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary btn-lg" href="shop.html"
+                >Shop the collection</a
+              >
+              <a
+                class="btn btn-ghost btn-lg"
+                data-href="whatsapp"
+                href="contact.html"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Order on WhatsApp<span class="sr-only">
+                  (opens in a new tab)</span
+                ></a
+              >
+            </div>
+            <ul class="hero-points">
+              <li>For women and men</li>
+              <li>Order online or on WhatsApp</li>
+              <li>Delivery arranged with you</li>
+            </ul>
+          </div>
+          <div class="hero-art">
+            <div class="hero-frame">
+              <img
+                src="images/hero.jpg"
+                width="900"
+                height="1125"
+                alt="Top: tan leather bow slides for women. Bottom: dark brown crossover leather slides for men"
+              /><span class="hero-tag hero-tag--top">For her</span
+              ><span class="hero-tag hero-tag--bottom">For him</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>Slides and slippers</span><span>Sandals and flip-flops</span
+          ><span>Loafers</span><span>For women</span><span>For men</span
+          ><span>Handmade by Amanda</span> <span>Slides and slippers</span
+          ><span>Sandals and flip-flops</span><span>Loafers</span
+          ><span>For women</span><span>For men</span
+          ><span>Handmade by Amanda</span>
+        </div>
+      </div>
+
+      <section class="section" aria-labelledby="cats-title">
+        <div class="container">
+          <div class="section-head" data-reveal>
+            <h2 id="cats-title">Find your pair</h2>
+            <p>
+              Start with the kind of shoe you want. Every style has sizes for
+              women and men.
+            </p>
+          </div>
+          <ul class="cats" id="category-cards"></ul>
+        </div>
+      </section>
+
+      <section class="section section--sand" aria-labelledby="fav-title">
+        <div class="container">
+          <div class="section-head section-head--row" data-reveal>
+            <div>
+              <h2 id="fav-title">New and most loved</h2>
+              <p>The pairs people ask about most.</p>
+            </div>
+            <a class="btn btn-outline" href="shop.html">See everything</a>
+          </div>
+          <div class="grid" id="featured"></div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="made-title">
+        <div class="container split">
+          <div class="split-art" data-reveal>
+            <img
+              src="images/p-suede-slides.jpg"
+              width="630"
+              height="788"
+              loading="lazy"
+              alt="Brown slides with a gold flower button on a soft grey rug"
+            />
+          </div>
+          <div data-reveal>
+            <h2 id="made-title">Made by Amanda</h2>
+            <p class="body-lg">
+              Every pair starts as a design and ends as a shoe you can wear all
+              day. Amanda makes each style herself, for women and for men.
+            </p>
+            <p>
+              Not sure about your size, or looking for a colour that is not
+              listed? Send her a message and she will help you choose.
+            </p>
+            <a class="btn btn-primary" href="about.html">Meet Amanda</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--dark" aria-labelledby="how-title">
+        <div class="container">
+          <div class="section-head" data-reveal>
+            <h2 id="how-title">How to order</h2>
+            <p>
+              Two ways to order. Amanda confirms every order with you before
+              anything is sent.
+            </p>
+          </div>
+          <ol class="steps">
+            <li data-reveal>
+              <span class="step-no">1</span>
+              <h3>Pick your size</h3>
+              <p>
+                Choose a size on the shoe you like and add it to your basket.
+              </p>
+            </li>
+            <li data-reveal>
+              <span class="step-no">2</span>
+              <h3>Send your order</h3>
+              <p>Tap Order on WhatsApp, or fill the short online order form.</p>
+            </li>
+            <li data-reveal>
+              <span class="step-no">3</span>
+              <h3>Amanda confirms</h3>
+              <p>
+                She checks stock, the final price and the delivery cost with
+                you.
+              </p>
+            </li>
+            <li data-reveal>
+              <span class="step-no">4</span>
+              <h3>Pay and receive</h3>
+              <p>
+                Pay as agreed, then collect your shoes or have them delivered.
+              </p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section" id="reviews" aria-labelledby="rev-title" hidden>
+        <div class="container">
+          <div class="section-head" data-reveal>
+            <h2 id="rev-title">What customers say</h2>
+          </div>
+          <ul class="reviews" id="review-list"></ul>
+        </div>
+      </section>
+
+      <section class="cta-band" aria-labelledby="cta-title">
+        <div class="container cta-inner" data-reveal>
+          <h2 id="cta-title">Looking for a pair that is not listed?</h2>
+          <p>Message Amanda on WhatsApp and tell her what you have in mind.</p>
+          <a
+            class="btn btn-gold btn-lg"
+            data-href="whatsapp"
+            href="contact.html"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Chat on WhatsApp<span class="sr-only">
+              (opens in a new tab)</span
+            ></a
+          >
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <p class="footer-name" data-bind="name">Amanda Shoes</p>
+          <p data-bind="address" hidden></p>
+          <p>
+            <a data-href="tel" href="contact.html" data-bind="phone"
+              >0915 703 8237</a
+            >
+          </p>
+          <p>
+            <a data-href="mailto:email" href="contact.html" data-bind="email"
+              >hello@example.com</a
+            >
+          </p>
+        </div>
+        <ul class="footer-links">
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="container footer-base">
+        <p>
+          &copy; <span data-year>2026</span>
+          <span data-bind="name">Amanda Shoes</span>.
+        </p>
+        <p class="sample-note" data-sample-notice></p>
+      </div>
+    </footer>
+  </body>
+</html>

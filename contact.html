@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Contact | Amanda Shoes</title>
+<meta name="description" content="Message Amanda on WhatsApp, find her on the map, or send a message from the form." />
+<meta name="theme-color" content="#26140F" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='12' fill='%23B8794A'/%3E%3Cpath d='M10 27c0-6 3-10 8-12l10 6c3 2 4 4 4 6H10z' fill='%2326140F'/%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+<script>
+// Content is only hidden for the scroll animation while script.js is running.
+// If script.js has not started within 2.5 seconds (wrong file name or folder),
+// show everything and display a warning.
+document.documentElement.classList.add("js");
+setTimeout(function () {
+  var root = document.documentElement;
+  if (root.hasAttribute("data-ready")) return;
+  root.classList.remove("js");
+  var warning = document.getElementById("script-warning");
+  if (warning) warning.hidden = false;
+  console.error("script.js did not load. Check that the file is named exactly script.js and sits in the same folder as the pages.");
+}, 2500);
+</script>
+<script src="script.js" defer></script>
+</head>
+<body>
+<div class="script-warning" id="script-warning" role="alert" hidden>The shop, basket and menu are switched off because <strong>script.js</strong> did not load. Check that the file is named exactly <strong>script.js</strong> and is in the same folder as the pages.</div>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<div class="topbar"><div class="container topbar-inner"><p data-bind="topbarLeft">Handmade shoes for women and men</p><p><a data-href="whatsapp" href="contact.html" target="_blank" rel="noopener noreferrer">Order on WhatsApp<span class="sr-only"> (opens in a new tab)</span></a></p></div></div>
+
+<header class="site-header" id="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="index.html" aria-label="Home">
+      <span class="logo-mark" aria-hidden="true" data-bind="initial">A</span>
+      <span class="logo-name" data-bind="name">Amanda Shoes</span>
+    </a>
+    <nav class="nav" id="primary-nav" aria-label="Main">
+      <ul class="nav-list">
+        <li><a class="nav-link" href="index.html">Home</a></li>
+        <li><a class="nav-link" href="shop.html">Shop</a></li>
+        <li><a class="nav-link" href="about.html">About</a></li>
+        <li><a class="nav-link" href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="header-tools">
+      <button class="basket-btn" type="button" data-open-basket aria-label="Open basket">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2zM9 8V6a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="basket-count" data-basket-count>0</span>
+      </button>
+      <button class="menu-toggle" type="button" id="menu-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu"><span class="menu-lines" aria-hidden="true"></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="page-head">
+    <div class="container">
+      <h1>Talk to Amanda</h1>
+      <p>Ask about sizes, colours or an order. WhatsApp is the fastest way to get a reply.</p>
+    </div>
+  </section>
+
+  <section class="section section--tight" aria-labelledby="find-title">
+    <div class="container find-grid">
+      <div class="info-card">
+        <h2 id="find-title">Find Amanda</h2>
+        <p class="address" data-bind="address" hidden></p>
+        <p><a data-href="tel" href="#form" data-bind="phone">0915 703 8237</a></p>
+        <p><a data-href="mailto:email" href="#form" data-bind="email">hello@example.com</a></p>
+        <h3>Opening hours</h3>
+        <p data-bind="hours">Monday to Saturday, 9:00 am to 6:00 pm</p>
+        <div class="info-actions">
+          <a class="btn btn-primary" data-href="whatsapp" href="#form" target="_blank" rel="noopener noreferrer">Chat on WhatsApp<span class="sr-only"> (opens in a new tab)</span></a>
+          <a class="btn btn-outline" id="directions" href="#map" target="_blank" rel="noopener noreferrer">Get directions<span class="sr-only"> (opens in a new tab)</span></a>
+        </div>
+      </div>
+      <div class="map" id="map"></div>
+    </div>
+  </section>
+
+  <section class="section section--sand" id="form" aria-labelledby="contact-title">
+    <div class="container contact-grid">
+      <div>
+        <h2 id="contact-title">Send a message</h2>
+        <p class="body-lg">Tell Amanda what you are looking for. For an order, add your size and the style you like.</p>
+      </div>
+      <div class="form-card">
+        <div class="form-result" id="contact-result" hidden tabindex="-1"></div>
+        <form id="contact-form" novalidate aria-label="Contact form">
+          <div class="field" data-field="name">
+            <label for="f-name">Your name</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="f-name-error" />
+            <p class="field-error" id="f-name-error"></p>
+          </div>
+          <div class="field" data-field="phone">
+            <label for="f-phone">Phone or WhatsApp number</label>
+            <input id="f-phone" name="phone" type="tel" autocomplete="tel" required aria-describedby="f-phone-error" />
+            <p class="field-error" id="f-phone-error"></p>
+          </div>
+          <div class="field" data-field="message">
+            <label for="f-message">Your message</label>
+            <textarea id="f-message" name="message" rows="5" maxlength="1500" required aria-describedby="f-message-error"></textarea>
+            <p class="field-error" id="f-message-error"></p>
+          </div>
+          <div class="hp" aria-hidden="true"><label>Leave this field empty<input type="text" name="company" tabindex="-1" autocomplete="off" /></label></div>
+          <button class="btn btn-primary btn-lg submit" type="submit"><span class="btn-label">Send message</span><span class="spinner" aria-hidden="true"></span></button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <p class="footer-name" data-bind="name">Amanda Shoes</p>
+      <p data-bind="address" hidden></p>
+      <p><a data-href="tel" href="contact.html" data-bind="phone">0915 703 8237</a></p>
+      <p><a data-href="mailto:email" href="contact.html" data-bind="email">hello@example.com</a></p>
+    </div>
+    <ul class="footer-links">
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+  <div class="container footer-base">
+    <p>&copy; <span data-year>2026</span> <span data-bind="name">Amanda Shoes</span>.</p>
+    <p class="sample-note" data-sample-notice>Some products, prices and reviews on this website are samples and will be replaced.</p>
+  </div>
+</footer>
+
+</body>
+</html>
